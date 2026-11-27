@@ -2,8 +2,6 @@
 ahmadalli.vscode-nginx-conf
 aykutsarac.jsoncrack-vscode
 bedirt.gpt-token-counter-live
-bierner.markdown-checkbox
-bierner.markdown-emoji
 bierner.markdown-footnotes
 bierner.markdown-yaml-preamble
 biomejs.biome
@@ -14,7 +12,6 @@ charliermarsh.ruff
 christian-kohler.npm-intellisense
 clinyong.vscode-css-modules
 codezombiech.gitignore
-davidanson.vscode-markdownlint
 docker.docker
 editorconfig.editorconfig
 emilast.logfilehighlighter
@@ -33,6 +30,7 @@ htmlhint.vscode-htmlhint
 ibm.output-colorizer
 ikuyadeu.r-pack
 jaredly.reason-vscode
+jnoortheen.nix-ide
 jock.svg
 koichisasada.vscode-rdbg
 kokororin.vscode-phpfmt
