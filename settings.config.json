@@ -935,7 +935,7 @@
   "java.project.importHint": true,
   "js/ts.autoClosingTags": true,
   "js/ts.experimental.updateImportsOnPaste": true,
-  "js/ts.experimental.useTsgo": true,
+  "js/ts.experimental.useTsgo": false,
   "js/ts.format.enable": false,
   "js/ts.format.insertSpaceAfterSemicolonInForStatements": false,
   "js/ts.hover.maximumLength": 5000,
